@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Básico -->
+    <title>Aladdin Festas e Eventos | Curitiba PR</title>
+    <meta name="description" content="Organização e Animação de Festas e Eventos desde 1997. Magia e profissionalismo em Curitiba.">
+    
+    <!-- Bootstrap 5 CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Google Fonts: Títulos modernos e corpo limpo -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS (Animate On Scroll) para efeitos "inovadores" ao rolar a página -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            color: #2c2c2c;
+        }
+
+        /* Cores da Marca: Roxo Místico + Dourado Mágico (Aladdin) */
+        :root {
+            --primary-dark: #1F1449;   /* Azul/Roxo Profundo */
+            --primary-gold: #D4AF37;    /* Dourado */
+            --primary-purple: #6A2C70;   /* Roxo Festa */
+            --soft-bg: #FDF8F5;
+        }
+
+        /* Navbar Customizada */
+        .navbar {
+            background: linear-gradient(90deg, var(--primary-dark) 0%, #2a1a5e 100%);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            padding: 1rem 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--primary-gold) !important;
+            letter-spacing: 1px;
+        }
+
+        .navbar-brand i {
+            color: #fff;
+            margin-right: 8px;
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: 0.3s;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--primary-gold) !important;
+            border-bottom: 2px solid var(--primary-gold);
+        }
+
+        /* Hero Section - Inovador com Overlay e Imagem de Fundo (representação mágica) */
+        .hero-section {
+            background: linear-gradient(45deg, rgba(31, 20, 73, 0.85), rgba(106, 44, 112, 0.75)), 
+                        url('https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+            background-size: cover;
+            background-position: center 30%;
+            background-attachment: fixed; /* Efeito parallax inovador */
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero-content {
+            padding: 60px 0;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+
+        .hero-title span {
+            color: var(--primary-gold);
+            border-bottom: 4px solid var(--primary-gold);
+            padding-bottom: 5px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px black;
+        }
+
+        .btn-gold {
+            background-color: var(--primary-gold);
+            color: var(--primary-dark);
+            font-weight: 700;
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: none;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .btn-gold:hover {
+            background-color: #fff;
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Seções */
+        .section-title {
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60%;
+            height: 4px;
+            background: var(--primary-gold);
+            border-radius: 2px;
+        }
+
+        .icon-box {
+            font-size: 2.5rem;
+            color: var(--primary-purple);
+            margin-bottom: 20px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            height: 100%;
+        }
+
+        .info-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 25px 40px rgba(106, 44, 112, 0.15);
+            border-color: var(--primary-gold);
+        }
+
+        /* Rodapé */
+        .footer {
+            background: var(--primary-dark);
+            color: #adb5bd;
+            padding: 40px 0 20px;
+            margin-top: 50px;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .footer a:hover {
+            color: var(--primary-gold);
+        }
+
+        .social-icon {
+            font-size: 1.8rem;
+            margin-right: 15px;
+        }
+
+        .badge-year {
+            background: var(--primary-gold);
+            color: var(--primary-dark);
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            .navbar-brand {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* Imagem inovadora: Efeito de borda mágica */
+        .magic-img {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            border: 4px solid var(--primary-gold);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+            transition: all 0.5s ease;
+            max-width: 100%;
+        }
+
+        .magic-img:hover {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+
+    <!-- Navbar Fixa -->
+    <nav id="navbar-main" class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-magic"></i> Aladdin <span style="font-weight:300; color:#fff;">Festas</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="border-color: #D4AF37;">
+                <span class="navbar-toggler-icon" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28212, 175, 55, 1%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e');"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#info">Registro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Home) -->
+    <section id="home" class="hero-section">
+        <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <span class="badge-year mb-3"><i class="bi bi-calendar-check"></i> 28 anos de magia</span>
+                    <h1 class="hero-title">Transformando <span>Sonhos</span> em Realidade</h1>
+                    <p class="hero-subtitle">Organização e Animação de Festas e Eventos em Curitiba desde 1997.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contato" class="btn btn-gold"><i class="bi bi-telephone-fill"></i> Fale Conosco</a>
+                        <a href="#sobre" class="btn btn-outline-light btn-lg px-4" style="border-radius: 50px;"><i class="bi bi-chevron-double-down"></i> Conheça</a>
+                    </div>
+                    <div class="mt-4 text-white-50">
+                        <i class="bi bi-check-circle-fill text-gold" style="color: #D4AF37;"></i> CNPJ Ativo • Serviços de excelência • 01.908.517/0001-46
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block text-end">
+                    <!-- Imagem com efeito inovador (representa festa e magia) -->
+                    <img src="https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Decoração Aladdin" class="magic-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre (com frase e valores) -->
+    <section id="sobre" class="py-5" style="background-color: var(--soft-bg);">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="text-gold" style="color: #D4AF37; font-weight: 600;"><i class="bi bi-stars"></i> UMA HISTÓRIA DE SUCESSO</span>
+                    <h2 class="section-title mt-2">Aladdin Festas e Eventos</h2>
+                    <p class="lead mt-4 fw-normal">Fundada em <strong>13 de Junho de 1997</strong>, a Aladdin é referência em organização de feiras, congressos, exposições e festas em Curitiba e região.</p>
+                    <p>Nossa razão social <strong>Aladdin Organização e Animação de Festas e Eventos LTDA</strong> carrega a seriedade de quase três décadas de mercado. Com situação cadastral <span class="badge bg-success">ATIVA</span> junto à Receita Federal, garantimos profissionalismo e criatividade em cada detalhe.</p>
+                    <div class="d-flex mt-4">
+                        <div class="me-4">
+                            <i class="bi bi-emoji-smile fs-1" style="color: #6A2C70;"></i>
+                            <h5>+5.000</h5>
+                            <p class="text-muted">Eventos Realizados</p>
+                        </div>
+                        <div>
+                            <i class="bi bi-trophy fs-1" style="color: #D4AF37;"></i>
+                            <h5>28 Anos</h5>
+                            <p class="text-muted">de Experiência</p>
+                        </div>
+                    </div>
+                    <!-- Frase inovadora -->
+                    <blockquote class="blockquote mt-4 p-3 bg-white rounded-4 shadow-sm border-start border-5" style="border-color: #D4AF37 !important;">
+                        <p><i class="bi bi-quote" style="color:#6A2C70;"></i> Criamos momentos que ficam para sempre na memória. A magia está nos detalhes.</p>
+                        <footer class="blockquote-footer">Equipe <cite title="Source Title">Aladdin</cite></footer>
+                    </blockquote>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <!-- Imagem representativa de evento corporativo/festa -->
+                    <img src="https://images.pexels.com/photos/3321797/pexels-photo-3321797.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Evento Aladdin" class="img-fluid rounded-4 shadow-lg">
+                    <div class="row mt-3 g-3">
+                        <div class="col-6">
+                            <img src="https://images.pexels.com/photos/3171837/pexels-photo-3171837.jpeg?auto=compress&cs=tinysrgb&w=300" class="img-fluid rounded-4 shadow" alt="Decoração 1">
+                        </div>
+                        <div class="col-6">
+                            <img src="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg?auto=compress&cs=tinysrgb&w=300" class="img-fluid rounded-4 shadow" alt="Decoração 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Informações de Registro (CNPJ, IE, Endereço) -->
+    <section id="info" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <i class="bi bi-building fs-1" style="color: #6A2C70;"></i>
+                <h2 class="section-title text-center mx-auto d-table">Informações Oficiais</h2>
+                <p class="text-muted">Transparência e credibilidade em primeiro lugar</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Card 1: Dados Registro -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+                    <div class="info-card text-center">
+                        <div class="icon-box"><i class="bi bi-file-earmark-text"></i></div>
+                        <h5>Registro Legal</h5>
+                        <hr class="w-25 mx-auto" style="color: #D4AF37;">
+                        <p class="mb-1"><strong>CNPJ:</strong> 01.908.517/0001-46</p>
+                        <p class="mb-1"><strong>IE PR:</strong> 90855073-00</p>
+                        <p class="mb-0"><strong>Abertura:</strong> 13/06/1997</p>
+                        <span class="badge bg-success mt-2">Ativa</span>
+                    </div>
+                </div>
+                <!-- Card 2: Atividade Principal -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+                    <div class="info-card text-center">
+                        <div class="icon-box"><i class="bi bi-briefcase"></i></div>
+                        <h5>Atividade Principal</h5>
+                        <hr class="w-25 mx-auto" style="color: #D4AF37;">
+                        <p>CNAE: 82.30-0-01</p>
+                        <p><small>Serviços de organização de feiras, congressos, exposições e festas.</small></p>
+                        <i class="bi bi-check-circle-fill text-success"></i> Razão Social: Aladdin Organizacao e Animacao de Festas e Eventos LTDA
+                    </div>
+                </div>
+                <!-- Card 3: Localização -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+                    <div class="info-card text-center">
+                        <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
+                        <h5>Endereço Sede</h5>
+                        <hr class="w-25 mx-auto" style="color: #D4AF37;">
+                        <p>Rua Major Theolindo Ferreira Ribas, 812 <br> Hauer, Curitiba - PR <br> CEP: 81630-100</p>
+                        <a href="https://maps.google.com/?q=Rua+Major+Theolindo+Ferreira+Ribas+812+Curitiba" target="_blank" class="btn btn-sm btn-outline-secondary mt-2"><i class="bi bi-map"></i> Ver no mapa</a>
+                    </div>
+                </div>
+                <!-- Card 4: Contato -->
+                <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="400">
+                    <div class="info-card text-center">
+                        <div class="icon-box"><i class="bi bi-envelope-paper"></i></div>
+                        <h5>Correspondência</h5>
+                        <hr class="w-25 mx-auto" style="color: #D4AF37;">
+                        <p class="small">Aladdin Festas e Eventos<br>Rua Major Theolindo Ferreira Ribas, 812<br>Hauer, Curitiba PR<br>81630-100</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato Detalhada (Telefones, Email, Horário) -->
+    <section id="contato" class="py-5" style="background: linear-gradient(135deg, #f5f0ff 0%, #fff4e6 100%);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="bg-white p-4 p-md-5 rounded-5 shadow-lg" data-aos="zoom-in">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 border-end-md">
+                                <h2 class="mb-4"><i class="bi bi-chat-dots-fill" style="color: #6A2C70;"></i> Fale com a Gênio da Lâmpada</h2>
+                                <p class="lead fs-6">Nossa equipe está pronta para realizar seu evento.</p>
+                                
+                                <div class="d-flex align-items-center mb-4">
+                                    <div class="flex-shrink-0">
+                                        <div class="bg-gold p-3 rounded-circle" style="background: #D4AF37;">
+                                            <i class="bi bi-telephone-fill fs-3 text-white"></i>
+                                        </div>
+                                    </div>
+                                    <div class="flex-grow-1 ms-3">
+                                        <h5 class="mb-0">(41) 3276-3108</h5>
+                                        <p class="text-muted mb-0">(41) 3767-299</p>
+                                        <a href="tel:+554132763108" class="text-decoration-none"><i class="bi bi-phone"></i> Ligar agora</a>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex align-items-center mb-4">
+                                    <div class="flex-shrink-0">
+                                        <div class="bg-purple p-3 rounded-circle" style="background: #1F1449;">
+                                            <i class="bi bi-envelope-fill fs-3 text-white"></i>
+                                        </div>
+                                    </div>
+                                    <div class="flex-grow-1 ms-3">
+                                        <h5 class="mb-0">aladdin@aladdinfestas.com.br</h5>
+                                        <a href="mailto:aladdin@aladdinfestas.com.br" class="text-decoration-none"><i class="bi bi-send"></i> Enviar E-mail</a>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex">
+                                    <div class="flex-shrink-0">
+                                        <i class="bi bi-clock-history fs-2" style="color: #6A2C70;"></i>
+                                    </div>
+                                    <div class="flex-grow-1 ms-3">
+                                        <h6>Atendimento</h6>
+                                        <p>Segunda a Sexta: 9h às 18h<br>Sábados: 9h às 12h (agendamentos)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6 mt-4 mt-md-0 ps-md-4">
+                                <h4 class="mb-3">Siga-nos</h4>
+                                <p>Acompanhe as novidades e inspirações para sua festa.</p>
+                                <div class="d-flex gap-3 mb-4">
+                                    <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-pinterest"></i></a>
+                                </div>
+                                <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.892659442019!2d-49.2536!3d-25.4418!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce5f4b1b1e1e1%3A0x4e1c8b1e1e1e1e1e!2sR.%20Maj.%20Theolindo%20Ferreira%20Ribas%2C%20812%20-%20Hauer%2C%20Curitiba%20-%20PR%2C%2081630-100!5e0!3m2!1spt-BR!2sbr!4v1710000000000" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                                <p class="mt-3 small text-muted"><i class="bi bi-pin-map-fill"></i> Rua Major Theolindo Ferreira Ribas, 812 - Hauer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5 mb-4">
+                    <h3 class="text-white"><i class="bi bi-magic"></i> Aladdin Festas</h3>
+                    <p class="text-white-50">Organização e Animação de Festas e Eventos LTDA<br>CNPJ: 01.908.517/0001-46</p>
+                    <p class="small">© 1997 - 2026 | 28 anos criando memórias inesquecíveis.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="text-white">Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white-50"><i class="bi bi-chevron-right"></i> Início</a></li>
+                        <li><a href="#sobre" class="text-white-50"><i class="bi bi-chevron-right"></i> Sobre</a></li>
+                        <li><a href="#info" class="text-white-50"><i class="bi bi-chevron-right"></i> Registro</a></li>
+                        <li><a href="#contato" class="text-white-50"><i class="bi bi-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white">Informações Fiscais</h5>
+                    <p class="text-white-50 small">
+                        Inscrição Estadual PR: 90855073-00<br>
+                        Data Abertura: 13/06/1997<br>
+                        Situação: Ativa
+                    </p>
+                    <!-- Frase final icônica -->
+                    <p class="fst-italic text-gold" style="color: #D4AF37 !important;">"A magia que você procura está na Aladdin."</p>
+                </div>
+            </div>
+            <hr class="opacity-25">
+            <div class="row">
+                <div class="col text-center">
+                    <p class="small mb-0">Desenvolvido com <i class="bi bi-heart-fill text-danger"></i> para Aladdin Festas e Eventos • Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        
+        // Ativar scroll suave para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
